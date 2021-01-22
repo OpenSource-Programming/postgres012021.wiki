@@ -2,7 +2,7 @@ All group members who are part of Postgres SQL learning process are required to 
 https://www.youtube.com/watch?v=qw--VYLpxG4
 
 Click on below link for Discord access:
-https://discord.gg/aA68DT3vyg
+https://discord.gg/MVdUDfJwFS
 
 Sample naming convention: mopen_postgres_createtable_012021.sql
 
