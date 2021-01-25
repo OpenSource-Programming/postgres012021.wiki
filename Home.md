@@ -5,7 +5,7 @@ So Please RSVP on our meetup page below if you are serious about learning Postgr
 
 Meetup page link: **https://www.meetup.com/Open-Source-Programming-Meetup-Group**
 
-The Training will be a **4 week program** after which you will be assigned a sample project to test your learning.
+The Training will be a **3 week program** after which you will be assigned a sample project to test your learning.
 
 
 **Coders will interacting with each other via Video conferencing hence sharing Video Conferencing Etiquette**:
