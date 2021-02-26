@@ -7,4 +7,4 @@ https://discord.gg/MVdUDfJwFS
 Sample naming convention: mopen_postgres_createtable_012021.sql
 
 Course Schedule can be found under below link: (send us a message on Discord if you don't have access to the schedule link below)
-https://docs.google.com/spreadsheets/d/1eKzNRVsatYgVxRgVXchqwDMLIkNMSP60LhKCZsvS8mQ/edit?usp=sharing
+https://tinyurl.com/postgressql
